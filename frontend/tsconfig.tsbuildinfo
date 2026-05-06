@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/baseview.tsx","./src/components/battleview.tsx","./src/components/hexscene.tsx","./src/components/loginscreen.tsx","./src/components/mainmenu.tsx","./src/components/matchgame.tsx","./src/components/sortgame.tsx","./src/data/mapdata.ts","./src/data/mapexpansion.ts","./src/store/gamestore.ts"],"version":"5.9.3"}

@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'ZCOOL KuaiLe', 'Fredoka One', cursive, system-ui, sans-serif;
+}
+
+/* 等轴格子的倾斜变换 */
+.iso-cell {
+  transform: skewX(-30deg) skewY(0deg);
+}
+.iso-cell-inner {
+  transform: skewX(30deg);
+}
